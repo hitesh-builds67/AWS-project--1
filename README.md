@@ -24,7 +24,7 @@ The Unit Converter web application is deployed on Amazon EC2 using two applicati
 
 ## Architecture Diagram
 
-"AWS Enterprise Multi-Tier Cloud Architecture" (Enterprise AWS Multi-Tier Architecture.png)
+![AWS Enterprise Multi-Tier Cloud Architecture](Enterprise%20AWS%20Multi-Tier%20Architecture.png)
 
 ## Application
 
